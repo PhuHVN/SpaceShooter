@@ -1,0 +1,472 @@
+fileFormatVersion: 2
+guid: c0bf34459ff10324eb64c7cc0de289b5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2030006277012047187
+    second: Destroyed_0
+  - first:
+      213: -5132642186515931051
+    second: Destroyed_1
+  - first:
+      213: 4010946958018046920
+    second: Destroyed_2
+  - first:
+      213: 621554519350296898
+    second: Destroyed_3
+  - first:
+      213: 1415852004270601806
+    second: Destroyed_4
+  - first:
+      213: -1953867869414577751
+    second: Destroyed_5
+  - first:
+      213: -8317546020614562291
+    second: Destroyed_6
+  - first:
+      213: -4942805557840492161
+    second: Destroyed_7
+  - first:
+      213: -4622192374838743209
+    second: Destroyed_8
+  - first:
+      213: -3591588394763247863
+    second: Destroyed_9
+  - first:
+      213: 7350188880652365701
+    second: Destroyed_10
+  - first:
+      213: -6060027748469579647
+    second: Destroyed_11
+  - first:
+      213: 532232273609338541
+    second: Destroyed_12
+  - first:
+      213: 6839944579304673153
+    second: Destroyed_13
+  - first:
+      213: 957388183334513240
+    second: Destroyed_14
+  - first:
+      213: -7796532826557627580
+    second: Destroyed_15
+  - first:
+      213: -2570395379174388729
+    second: Destroyed_16
+  - first:
+      213: 1880995717371383432
+    second: Destroyed_17
+  - first:
+      213: 3917187731032548568
+    second: Destroyed_18
+  - first:
+      213: 3877338742066689881
+    second: Destroyed_19
+  - first:
+      213: -6165523653091950174
+    second: Destroyed_20
+  - first:
+      213: 4845859093425228827
+    second: Destroyed_21
+  - first:
+      213: -534365495661324704
+    second: Destroyed_22
+  - first:
+      213: -4397151323220223725
+    second: Destroyed_23
+  - first:
+      213: 6773600224433509137
+    second: Destroyed_24
+  - first:
+      213: 5924051612719886553
+    second: Destroyed_25
+  - first:
+      213: 738421241453586439
+    second: Destroyed_26
+  - first:
+      213: -71436083029968730
+    second: Destroyed_27
+  - first:
+      213: -7312991516798633040
+    second: Destroyed_28
+  - first:
+      213: -1938270763823040345
+    second: Destroyed_29
+  - first:
+      213: -4322710256460655043
+    second: Destroyed_30
+  - first:
+      213: 6289527363294274330
+    second: Destroyed_31
+  - first:
+      213: 2656826846585727828
+    second: Destroyed_32
+  - first:
+      213: -4179431905259365103
+    second: Destroyed_33
+  - first:
+      213: -1070143900771055965
+    second: Destroyed_34
+  - first:
+      213: 4532344470723358947
+    second: Destroyed_35
+  - first:
+      213: -8087342144022297264
+    second: Destroyed_36
+  - first:
+      213: -9094974836271058645
+    second: Destroyed_37
+  - first:
+      213: 4094150222211771025
+    second: Destroyed_38
+  - first:
+      213: 4297251757505940805
+    second: Destroyed_39
+  - first:
+      213: 345590493190060743
+    second: Destroyed_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Destroyed_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa32e6eb08f3d3e0800000000000000
+      internalID: -2030006277012047187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destroyed_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550a881102135c8b0800000000000000
+      internalID: -5132642186515931051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destroyed_2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb6995e10fb9a730800000000000000
+      internalID: 4010946958018046920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destroyed_3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241c96eca8430a800800000000000000
+      internalID: 621554519350296898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destroyed_4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46f21975ed16a310800000000000000
+      internalID: 1415852004270601806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destroyed_5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9ae79568772e4e0800000000000000
+      internalID: -1953867869414577751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destroyed_6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e1e4666f3229c80800000000000000
+      internalID: -8317546020614562291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destroyed_7
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7947138880a76bb0800000000000000
+      internalID: -4942805557840492161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destroyed_8
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fa736468caadfb0800000000000000
+      internalID: -4622192374838743209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Destroyed_9
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f98be426d182ec0800000000000000
+      internalID: -3591588394763247863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 06b9c8aed4500e8479c12665f6b57370
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":10.0,"y":1.0},"gridSpriteSize":{"x":192.0,"y":192.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Destroyed_0: -2030006277012047187
+      Destroyed_1: -5132642186515931051
+      Destroyed_2: 4010946958018046920
+      Destroyed_3: 621554519350296898
+      Destroyed_4: 1415852004270601806
+      Destroyed_5: -1953867869414577751
+      Destroyed_6: -8317546020614562291
+      Destroyed_7: -4942805557840492161
+      Destroyed_8: -4622192374838743209
+      Destroyed_9: -3591588394763247863
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

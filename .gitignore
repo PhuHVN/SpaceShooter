@@ -1,0 +1,77 @@
+# =========================
+# Unity
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Oo]bj/
+Assets/AssetStoreTools*
+
+# Nếu có dùng Cache Server
+/[Cc]ache/
+
+# User-specific
+*.pidb
+*.booproj
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.swp
+*.lock
+*.tmp
+*.bak
+*.orig
+*.old
+
+# Auto-generated VS/JetBrains files
+*.csproj
+*.unityproj
+*.sln
+*.sln.dotsettings
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.pidb.meta
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Crash Reports
+sysinfo.txt
+
+# =========================
+# Visual Studio
+# =========================
+.vs/
+.vscode/
+*.DotSettings.user
+
+# =========================
+# OS-specific
+# =========================
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+desktop.ini
+
+# =========================
+# Build outputs
+# =========================
+*.apk
+*.aab
+*.xcodeproj
+*.xcworkspace
+*.xcuserstate
+*.ipa
+*.app
+*.exe
+*.dll
+*.mp4
+*.zip
+*.unitypackage
